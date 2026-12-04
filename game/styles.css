@@ -1,0 +1,77 @@
+/* Cauldron Words — warm dark cauldron theme, big readable tiles. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: #17101f radial-gradient(ellipse at 50% -10%, #3d1f4d 0%, #17101f 60%);
+  color: #f5ead9;
+  font-family: Georgia, 'Times New Roman', serif;
+  min-height: 100vh;
+}
+.app { max-width: 860px; margin: 0 auto; padding: 18px 20px 40px; }
+header { text-align: center; margin-bottom: 14px; }
+header h1 { font-size: 44px; margin: 6px 0 2px; letter-spacing: 3px; color: #ffb347; text-shadow: 0 2px 0 #7a2e0e, 0 0 24px rgba(255, 150, 50, .45); }
+.tagline { margin: 0; font-size: 17px; color: #d8c3a5; font-style: italic; }
+
+.panel { background: rgba(255, 244, 220, .07); border: 2px solid #6b4a2f; border-radius: 14px; padding: 20px 24px; }
+.panel h2 { color: #ffd97a; letter-spacing: 2px; margin: 4px 0 12px; font-size: 26px; }
+.twist { background: #4a2a12; border: 2px solid #ff9a3c; border-radius: 10px; padding: 12px 14px; font-size: 17px; line-height: 1.5; margin-bottom: 14px; }
+.rules { font-size: 17px; line-height: 1.55; padding-left: 22px; }
+.rules li { margin-bottom: 8px; }
+.controls, .scoring { font-size: 15px; color: #e8d9bd; margin: 10px 0; line-height: 1.5; }
+
+.big-btn {
+  display: block; width: 100%; margin-top: 16px; padding: 14px;
+  font-size: 20px; font-weight: bold; letter-spacing: 1px;
+  color: #2a1503; background: linear-gradient(#ffd97a, #ff9a3c);
+  border: none; border-radius: 10px; cursor: pointer;
+}
+.big-btn:hover { filter: brightness(1.1); }
+.btn {
+  padding: 10px 18px; font-size: 16px; border-radius: 8px; cursor: pointer;
+  background: #3a2b4d; color: #f5ead9; border: 1px solid #8a6fb0;
+}
+
+.statusbar { display: flex; justify-content: space-between; font-size: 18px; font-weight: bold; margin-bottom: 12px; flex-wrap: wrap; gap: 6px; }
+.hearts { color: #ff5d73; letter-spacing: 2px; }
+.recipe { background: #241a33; border: 1px solid #8a6fb0; border-radius: 10px; padding: 12px 16px; margin-bottom: 14px; }
+.theme { color: #c9a7ff; font-size: 15px; letter-spacing: 2px; text-transform: uppercase; }
+.clue { font-size: 21px; margin: 6px 0; line-height: 1.4; }
+.pattern { font-size: 20px; letter-spacing: 3px; color: #ffd97a; font-family: 'Courier New', monospace; }
+.attempts { font-size: 15px; color: #d8c3a5; margin-top: 6px; }
+
+.slot { display: flex; gap: 8px; justify-content: center; margin: 6px 0 14px; }
+.slot-tile {
+  width: 52px; height: 56px; display: flex; align-items: center; justify-content: center;
+  font-size: 30px; font-weight: bold; font-family: 'Courier New', monospace;
+  background: #241a33; border: 2px dashed #8a6fb0; border-radius: 8px; color: #8a6fb0;
+}
+.slot-tile.filled { background: #ffd97a; color: #2a1503; border: 2px solid #ff9a3c; }
+.tray { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-bottom: 14px; }
+.tile {
+  width: 56px; height: 56px; font-size: 26px; font-weight: bold; font-family: 'Courier New', monospace;
+  background: #f5ead9; color: #2a1503; border: 2px solid #b08d57; border-radius: 8px; cursor: pointer;
+}
+.tile:hover:not(:disabled) { background: #ffe9b0; transform: translateY(-2px); }
+.tile.picked { background: #ffb347; }
+.tile.eaten { background: #241a33; color: #5c4a72; border-color: #3a2b4d; cursor: default; text-decoration: line-through; }
+.actions { display: flex; gap: 10px; align-items: center; }
+.actions .big-btn { margin-top: 0; width: auto; flex: 1; }
+.message { min-height: 24px; font-size: 17px; margin: 12px 0 4px; line-height: 1.4; }
+.message.good { color: #8dff9e; }
+.message.warn { color: #ffd97a; }
+.message.bad { color: #ff8d9e; }
+.history h3 { margin: 10px 0 6px; font-size: 16px; color: #d8c3a5; }
+.guess-row { display: flex; gap: 5px; align-items: center; margin-bottom: 6px; }
+.guess-tile {
+  width: 34px; height: 34px; display: flex; align-items: center; justify-content: center;
+  font-size: 20px; font-weight: bold; font-family: 'Courier New', monospace; border-radius: 6px; color: #fff;
+}
+.guess-tile.hit { background: #2e9e4f; }
+.guess-tile.near { background: #d9a400; }
+.guess-tile.miss { background: #5c5c6e; }
+.guess-note { font-size: 14px; color: #d8c3a5; margin-left: 6px; }
+.legend { font-size: 14px; color: #bfae8e; margin: 8px 0 0; }
+
+.over-line { font-size: 19px; line-height: 1.5; }
+.stars { font-size: 40px; color: #ffd97a; letter-spacing: 6px; text-align: center; margin: 10px 0; }
+.over-score { font-size: 19px; text-align: center; }
